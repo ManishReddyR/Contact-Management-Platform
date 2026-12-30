@@ -1,12 +1,15 @@
 # Contact Management Platform
 
-A full-stack contact management application built using **Angular 21** and **Spring Boot 4.1 (Java 17)**. The application allows authenticated users to manage contact records stored in a **PostgreSQL** database. It implements all the requirements for both **Level 1** and **Level 2** of the assessment.
+A full-stack contact management application built using Angular, TypeScript, Spring Boot, Java, and PostgreSQL.
+
+The application enables authenticated users to create and view contact records through a user-friendly interface and protected REST APIs. It demonstrates full-stack application development, JWT-based authentication, client-side and server-side validation, and relational database integration.
+
 
 ---
 
 # Features
 
-## Level 1 – Contact Management
+## Contact Management
 
 - Create new contacts
 - View all saved contacts
@@ -15,7 +18,7 @@ A full-stack contact management application built using **Angular 21** and **Spr
 - Persistent storage using PostgreSQL
 - Automatic refresh of the contacts list after creating a record
 
-## Level 2 – Authentication
+## Authentication
 
 - User login
 - JWT-based authentication
@@ -55,7 +58,7 @@ A full-stack contact management application built using **Angular 21** and **Spr
 # Project Structure
 
 ```
-contact-management-assessment
+Contact-Management-Platform
 │
 ├── backend
 │   ├── src
@@ -89,9 +92,9 @@ Before running the project, ensure the following software is installed:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ManishReddyR/Assesment.git
+git clone https://github.com/ManishReddyR/Contact-Management-Platform.git
 
-cd Assessment
+cd Contact-Management-Platform
 ```
 
 ---
@@ -317,7 +320,7 @@ Example:
 
 # Security
 
-- Passwords are encrypted using BCrypt.
+- Passwords are securely hashed using BCrypt.
 - JWT authentication protects all contact endpoints.
 - Passwords are never returned in API responses.
 - Protected endpoints require a valid Bearer Token.
